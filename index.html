@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meu Clima</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cartao">
+    <h1>🌤️ Meu Clima</h1>
+
+    <div class="busca">
+      <input type="text" id="cidade" placeholder="Digite uma cidade..." />
+      <button onclick="buscarClima()">Buscar</button>
+    </div>
+
+    <div id="resultado" class="resultado escondido">
+      <h2 id="nome-cidade"></h2>
+      <div id="icone-clima" class="icone"></div>
+      <p id="temperatura" class="temperatura"></p>
+      <p id="descricao" class="descricao"></p>
+
+      <div id="previsao" class="previsao"></div>
+    </div>
+
+    <div id="erro" class="erro escondido">
+      ⚠️ Cidade não encontrada. Tente novamente.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
